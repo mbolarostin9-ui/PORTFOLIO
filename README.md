@@ -11,7 +11,7 @@ Je suis **MBOLA ROSTIN**, développeur web passionné par la création de sites 
 ![Portfolio Preview](./preview.png)
 
 🔗 **Visiter mon portfolio :**  
-https://mbolarostin9-ui.github.io/Carte-de-visite-en-ligne/
+https://mbolarostin9-ui.github.io/PORTFOLIO/
 
 ## 🛠️ Technologies utilisées
 
